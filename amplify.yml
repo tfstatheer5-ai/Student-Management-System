@@ -1,19 +1,1 @@
 
-version: 1
-frontend:
-  phases:
-    preBuild:
-      commands:
-        - echo "No dependencies to install"
-    build:
-      commands:
-        - echo "Static website ready"
-  artifacts:
-    baseDirectory: /
-    files:
-      - index.html
-      - style.css
-      - script.js
-  cache:
-    paths: []
-
