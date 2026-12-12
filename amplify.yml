@@ -4,13 +4,15 @@ frontend:
   phases:
     preBuild:
       commands:
-        - echo "No dependencies to install"
+        - echo "Installing skipped"
     build:
       commands:
-        - echo "Static website ready"
+        - echo "Building static website"
   artifacts:
-    baseDirectory: /
+    baseDirectory: .
     files:
-      - '**/*'
+      - index.html
+      - style.css
+      - script.js
   cache:
     paths: []
