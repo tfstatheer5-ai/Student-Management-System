@@ -3,9 +3,11 @@ version: 1
 frontend:
   phases:
     preBuild:
-      commands: []
+      commands:
+        - echo "No dependencies to install"
     build:
-      commands: []
+      commands:
+        - echo "Static website ready"
   artifacts:
     baseDirectory: /
     files:
