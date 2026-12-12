@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Student Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">CS</div>
+        <div><strong>CloudCampus</strong><span>Student Portal</span></div>
+      </div>
+      <nav>
+        <a class="nav-link active" href="#dashboard">▦ <span>Dashboard</span></a>
+        <a class="nav-link" href="#students">♙ <span>Students</span></a>
+      </nav>
+      <div class="sidebar-note">
+        <div class="cloud-icon">☁</div>
+        <strong>Cloud project demo</strong>
+        <p>A simple student management application for demonstrating cloud deployment.</p>
+      </div>
+      <div class="sidebar-footer">Networking Project · 2026</div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">STUDENT MANAGEMENT SYSTEM</p>
+          <h1>Dashboard</h1>
+        </div>
+        <div class="topbar-right">
+          <span class="status-dot"></span><span class="live-label">Application running</span>
+          <div class="avatar">A</div>
+        </div>
+      </header>
+
+      <section class="welcome">
+        <div>
+          <p class="eyebrow light">WELCOME BACK</p>
+          <h2>Manage your students with ease.</h2>
+          <p>Add student records, search the directory, and track your class at a glance.</p>
+        </div>
+        <div class="welcome-art" aria-hidden="true">☁</div>
+      </section>
+
+      <section class="stats-grid" id="dashboard">
+        <article class="stat-card">
+          <div class="stat-icon purple">♙</div><p>Total students</p><strong id="totalCount">0</strong><small>Registered in this browser</small>
+        </article>
+        <article class="stat-card">
+          <div class="stat-icon green">✓</div><p>Active students</p><strong id="activeCount">0</strong><small>Currently active</small>
+        </article>
+        <article class="stat-card">
+          <div class="stat-icon orange">▤</div><p>Departments</p><strong id="departmentCount">0</strong><small>Unique departments</small>
+        </article>
+      </section>
+
+      <section class="panel form-panel" id="students">
+        <div class="section-heading">
+          <div><p class="eyebrow">DIRECTORY</p><h2>Add a student</h2></div>
+          <span class="section-tag">NEW RECORD</span>
+        </div>
+        <form id="studentForm">
+          <div class="form-grid">
+            <label>Full name<input id="name" type="text" placeholder="e.g. Ayesha Khan" required maxlength="60"></label>
+            <label>Roll number<input id="roll" type="text" placeholder="e.g. 25-CS-001" required maxlength="20"></label>
+            <label>Email address<input id="email" type="email" placeholder="student@example.com" required maxlength="80"></label>
+            <label>Department
+              <select id="department" required>
+                <option value="">Select department</option>
+                <option>Computer Science</option>
+                <option>Information Technology</option>
+                <option>Software Engineering</option>
+                <option>Electrical Engineering</option>
+                <option>Business Administration</option>
+                <option>Accounting & Finance</option>
+              </select>
+            </label>
+          </div>
+          <div class="form-actions">
+            <p id="formMessage" class="form-message" aria-live="polite"></p>
+            <button class="primary-btn" type="submit">＋ Add student</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel table-panel">
+        <div class="section-heading table-heading">
+          <div><p class="eyebrow">ALL RECORDS</p><h2>Student directory</h2></div>
+          <div class="table-tools">
+            <input id="searchInput" class="search-input" type="search" placeholder="Search students...">
+            <button id="exportBtn" class="secondary-btn" type="button">↓ Export CSV</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>STUDENT</th><th>ROLL NUMBER</th><th>DEPARTMENT</th><th>STATUS</th><th>ACTION</th></tr></thead>
+            <tbody id="studentTable"></tbody>
+          </table>
+          <div id="emptyState" class="empty-state">
+            <div>♙</div><strong>No students yet</strong><p>Add your first student using the form above.</p>
+          </div>
+        </div>
+        <div class="table-footer"><span id="recordSummary">Showing 0 records</span><span>Data saved in this browser</span></div>
+      </section>
+      <footer class="page-footer">CloudCampus Student Portal <span>Built for Cloud Computing & Networking Project</span></footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
